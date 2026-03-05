@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fusion Quiz Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Fusion Quiz Experience</h1>
+    <p>Advanced Styling & JavaScript</p>
+</header>
+
+<!-- IMAGE CAROUSEL SECTION -->
+<section class="carousel-section">
+    <h2>Interactive Image Carousel</h2>
+    <div class="carousel">
+        <img id="carouselImage" src="https://picsum.photos/id/1015/800/400">
+        <div class="carousel-buttons">
+            <button onclick="prevImage()">◀</button>
+            <button onclick="nextImage()">▶</button>
+        </div>
+    </div>
+</section>
+
+<!-- QUIZ SECTION -->
+<section class="quiz-section">
+    <div class="quiz-box">
+        <h2>Interactive Quiz</h2>
+
+        <p id="question">Loading question...</p>
+
+        <select id="answerSelect">
+            <option value="">-- Select Answer --</option>
+        </select>
+
+        <button class="submit-btn" onclick="checkAnswer()">Submit</button>
+        <button class="next-btn" onclick="nextQuestion()">Next</button>
+
+        <p id="feedback"></p>
+        <p id="score"></p>
+    </div>
+</section>
+
+<!-- API SECTION -->
+<section class="api-section">
+    <h2>Fusion Fun Generator</h2>
+    <button class="fusion-btn" onclick="getJoke()">Generate Fun</button>
+    <p id="joke"></p>
+</section>
+
+<footer>
+    <p>© 2026 Fusion Quiz Experience | ApexPlanet Task-3</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
